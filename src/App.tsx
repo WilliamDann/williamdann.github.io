@@ -30,7 +30,7 @@ function Home({ menuOpen }: { menuOpen: boolean }) {
       <p>Foundation Series, Isaac Asimov</p>
       <p>LOTR Audiobooks read by Andy Serkis, Tolkien</p>
       <Gap lines={1} />
-      <b>Currently Reading: </b><span>Xenocide, Orson Scott Card</span>
+      <b>Currently Reading: </b><span>Children of the Mind, Orson Scott Card</span>
       <Gap lines={1} />
       <h3>Favorite Games: </h3>
       <p>Factorio</p>
