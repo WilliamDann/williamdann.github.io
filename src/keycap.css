@@ -40,8 +40,9 @@
   --keycap-light-25      : rgba(255, 255, 255, 0.25);
 }
 
-button:not(.menu-tab),
-a {
+.graph-paper:not(.tournament-analysis) button:not(.menu-tab),
+.graph-paper:not(.tournament-analysis) a,
+.menu-content a {
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -72,8 +73,9 @@ a {
   cursor        : pointer;
 }
 
-button:not(.menu-tab)::before,
-a::before {
+.graph-paper:not(.tournament-analysis) button:not(.menu-tab)::before,
+.graph-paper:not(.tournament-analysis) a::before,
+.menu-content a::before {
   content: "";
   position: absolute;
   top: 3px;
@@ -93,18 +95,21 @@ a::before {
   z-index: -1;
 }
 
-button:not(.menu-tab):hover,
-a:hover {
+.graph-paper:not(.tournament-analysis) button:not(.menu-tab):hover,
+.graph-paper:not(.tournament-analysis) a:hover,
+.menu-content a:hover {
   transform: translateY(-1px);
 }
 
-button:not(.menu-tab):hover::before,
-a:hover::before {
+.graph-paper:not(.tournament-analysis) button:not(.menu-tab):hover::before,
+.graph-paper:not(.tournament-analysis) a:hover::before,
+.menu-content a:hover::before {
   background: linear-gradient(90deg, var(--keycap-face-left-hv), var(--keycap-face-right-hv));
 }
 
-button:not(.menu-tab):active,
-a:active {
+.graph-paper:not(.tournament-analysis) button:not(.menu-tab):active,
+.graph-paper:not(.tournament-analysis) a:active,
+.menu-content a:active {
   transform: translateY(2px);
   box-shadow:
     inset -4px 0 4px var(--keycap-shadow-10),
@@ -113,8 +118,9 @@ a:active {
     5px 10px 15px var(--keycap-shadow-30);
 }
 
-button:not(.menu-tab):active::before,
-a:active::before {
+.graph-paper:not(.tournament-analysis) button:not(.menu-tab):active::before,
+.graph-paper:not(.tournament-analysis) a:active::before,
+.menu-content a:active::before {
   top: 5px;
   left: 5px;
   bottom: 11px;

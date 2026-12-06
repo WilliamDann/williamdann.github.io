@@ -19,17 +19,34 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          path: williamdann.github.io
+      - uses: actions/checkout@v4
+        with:
+          repository: WilliamDann/chessboard
+          ref: master
+          path: chessboard
       - uses: actions/setup-node@v4
         with:
           node-version: 20
           cache: npm
+          cache-dependency-path: |
+            chessboard/package-lock.json
+            williamdann.github.io/package-lock.json
       - run: npm ci
+        working-directory: chessboard
       - run: npm run build
+        working-directory: chessboard
+      - run: npm ci
+        working-directory: williamdann.github.io
+      - run: npm run build
+        working-directory: williamdann.github.io
       - name: SPA fallback
         run: cp dist/index.html dist/404.html
+        working-directory: williamdann.github.io
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: williamdann.github.io/dist
 
   deploy:
     needs: build

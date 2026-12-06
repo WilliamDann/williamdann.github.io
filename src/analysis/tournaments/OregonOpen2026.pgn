@@ -1,0 +1,249 @@
+[Event "Oregon Open 2026: Round 1"]
+[Site "?"]
+[Date "2026.09.13"]
+[Round "?"]
+[White "William Dann"]
+[Black "Victor Diego"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "C54"]
+[Opening "Italian Game: Classical Variation, Greco Gambit, Modern Line"]
+[StudyName "Oregon Open 2026"]
+[ChapterName "Round 1"]
+[ChapterURL "https://lichess.org/study/9XJJ93Lr/xVWDYnLf"]
+[Annotator "https://lichess.org/@/takes_takes_takes"]
+[UTCDate "2026.09.13"]
+[UTCTime "04:42:45"]
+[Orientation "white"]
+
+1. e4 { I'm playing the White Pieces here, looking to open the event strong.
+
+ } e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. e5 { 
+
+Scotch Gambit. 
+White is trying to destabilize the black knight on f6. There is only one way to keep it active:
+
+ } d5 $1 { Making a square for the knight on e4. This is the only move. } ( 6... Ng4 $2 7. cxd4 $16 { White gets total control over the center of the board. } ) ( 6... Nh5 $2 7. Ng5 $1 $18 { attacks the trapped knight on h5, and the f7 square. } ) ( 6... Ne4 $2 { This knight is trapped. } 7. Bd5 $1 $16 { Black has some tricks but they're not going to work. } ) ( 6... Ng8 $2 { Isn't losing anything, but it's just sad. } 7. cxd4 $18 ) 7. Bb5 Ne4 { To go here is why black played ...d5. } 8. cxd4 Bb6 9. Nc3 O-O 10. Be3 { 
+
+Black's goal in this position is simple: Win the d4 pawn. All of black's play from here will be based on that theme.
+
+ } Bg4 { Indirectly attacks the tender d4 pawn, as if the knight captures on d4 the queen can be captured by the bishop. This is called a Pin.
+
+ } 11. h3 $1 { An important detail. } ( 11. Qc2 $6 11... Bf5 12. Qb3 { (as happened in the game, but without h3) } Na5 $1 13. Qxd5 Qe7 $1 { the white queen is trapped on d5! Playing h3 pushes the bishop away from it's current diagonal. This allows white to play Qd7, meaning it's not trapped in this line. That is the point of 11. h3. } ) 11... Bh5 12. Qc2 Bg6 13. Qb3 { Counter-attacking d5 to force a knight retreat, reducing pressure on d5.
+
+ } Ne7 14. Nh4 c6 { This was my last move of prepared and memorized theory.
+
+ } 15. Nxg6 $6 { I had some vauge memory of this move, and I made it like I knew it all along. I was rightly unsure this was good. In the future, I should be more honest with myself of if what I remember is really theory!  } ( 15. Be2 { was better, black will be able to put a knight on f5 with Nh4 knight gone! This means it's easier for my d4 pawn to live. } Nf5 16. Nxf5 Bxf5 17. O-O $14 { and white is doing okay.
+
+ } ) 15... hxg6 16. Bd3 Nf5 { Continuing the siege on d4. } 17. Bxe4 dxe4 18. O-O $2 { Leaving the d4 pawn out to dry. } ( 18. O-O-O $1 18... Nxd4 19. Qc4 c5 20. Nxe4 { would have maintained material equality, even if I did lose the d-pawn. } ) 18... Nxd4 19. Bxd4 Qxd4 $17 { Black was successful in their siege of d4. Things don't look so good for me from here.
+
+
+ } 20. e6 { Aiming to complicate matters by attacking black's king. } Rae8 21. exf7+ Rxf7 22. Rad1 Qf6 23. Rd7 { This was a bluff, black can win on the spot:
+
+ } Re7 $2 ( 23... Bxf2+ $1 24. Kh1 e3 25. Rxf7 Qxf7 $19 { The black e-pawn will become a queen and end the game. } ) 24. Rxe7 Qxe7 25. Nd1 Kh7 26. Ne3 Rf6 27. Ng4 Re6 28. Ne3 Rd6 29. Rd1 Bxe3 30. fxe3 Rxd1+ 31. Qxd1 Qc5 { I had some hope now. Queen endgames are very hard to win without a passed pawn. If white is able to reach the same position three times, the game can be declared a draw. My opponent, who was quite low on time, let this happen.
+
+ } 32. Qe1 Qg5 33. Qc3 c5 34. Qe1 b5 35. Qf2 c4 36. Qd2 Qc5 37. Qe1 Kg8 38. Qd2 Kh7 39. Qe1 Qg5 40. Qd2 Qe5 41. Qe1 g5 42. Qd2 Qc5 43. Qe2 Kg6 44. a3 a6 45. Kf2 Kf6 46. Qd2 Qe5 47. Qd8+ Kg6 48. Qd2 Kf7 49. Qd7+ Kg6 50. Qd2 Qc5 51. Qd7 Qe5 52. Qd2 Qc5 53. Qd7 Qe5 54. Qd2 { Draw by Repetition. Black was very low on time throughout this ending. } 1/2-1/2
+
+
+[Event "Oregon Open 2026: Round 2"]
+[Site "?"]
+[Date "2026.09.13"]
+[Round "?"]
+[White "Atharv Murthy"]
+[Black "William Dann"]
+[Result "0-1"]
+[Variant "Standard"]
+[ECO "B10"]
+[Opening "Caro-Kann Defense: Accelerated Panov Attack, Modern Variation"]
+[StudyName "Oregon Open 2026"]
+[ChapterName "Round 2"]
+[ChapterURL "https://lichess.org/study/9XJJ93Lr/Fw2QawGo"]
+[Annotator "https://lichess.org/@/takes_takes_takes"]
+[UTCDate "2026.09.13"]
+[UTCTime "04:53:19"]
+[Orientation "white"]
+
+1. e4 c6 { I'm now playing black, after a lucky and difficult draw.
+
+ } 2. c4 d5 3. exd5 cxd5 4. cxd5 Nf6 5. d4 Nxd5 6. Nf3 Nc6 7. Bc4 e6 { 
+
+The white d4 pawn is isolated. Black wants to play the long-game and eventually collect that pawn, while white aims to use the open lines to attack black long before that happens. A tense position, for sure.
+
+ } 8. Bxd5 $6 { Trade are better for me in the long-run. } 8... Qxd5 9. Nc3 Qd8 10. Bf4 Be7 11. d5 $1 { 
+
+Aiming to open the position to attack the black king. I'll have to be careful from here.
+
+ } 11... exd5 12. Qxd5 $6 ( 12. Nxd5 { Attacks c7, which is what I was expecting. } O-O 13. Nc7 Rb8 14. Nd5 Ra8 { Would have forced me to either give up material (rook for bishop) or draw. I thought this was my opponent's intent, because they were about 400 points lower rated than me. I would have given up the exchange. } ) 12... Be6 13. Qxd8+ Rxd8 14. Ng5 $2 { 
+
+I think my opponent was following a script: Trade peices with higher rated opponents and try to make a draw. This game is a great example of why that does not work:
+
+ } 14... Bc4 $1 $18 { 
+
+Preventing white from castling. The king is now stuck in the center, and will be ruthlessly attacked.
+
+ } 15. b3 Ba6 16. a3 Bf6 17. Nce4 $4 { 
+
+The pressure resulted in a blunder. From here the game was simple and is given with no comment.
+
+ } 17... Bxa1 18. f3 O-O 19. h4 h6 20. Nh3 Bd4 21. g4 Rfe8 22. g5 h5 23. Rh2 Ne5 24. Bxe5 Bxe5 25. Re2 Bxe2 26. Kxe2 Bb2 27. a4 f5 28. gxf6 Bxf6 29. Ng5 Bxg5 30. hxg5 Rxe4+ 31. fxe4 Rf8 32. e5 h4 33. e6 h3 34. e7 h2 35. exf8=Q+ Kxf8 36. Kf2 h1=Q { and black won shortly. } 0-1
+
+
+[Event "Oregon Open 2026: Round 3"]
+[Site "?"]
+[Date "2026.09.13"]
+[Round "?"]
+[White "William Dann"]
+[Black "Sam Herford"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "C56"]
+[Opening "Italian Game: Scotch Invitation Declined"]
+[StudyName "Oregon Open 2026"]
+[ChapterName "Round 3"]
+[ChapterURL "https://lichess.org/study/9XJJ93Lr/t7uh6ZPw"]
+[Annotator "https://lichess.org/@/takes_takes_takes"]
+[UTCDate "2026.09.13"]
+[UTCTime "04:57:25"]
+[Orientation "black"]
+
+1. e4 { I had white again, hoping to do better than last time I played this move!
+
+ } e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 d6 $6 { 
+
+Black wanted to avoid the setups we talked about in Game 1.
+
+ } 5. Ng5 $1 { Attacking f7. } 5... d5 { Trying to defend it. } 6. exd5 Na5 7. Bb5+ $6 { Fails to punish black for their play. } ( 7. dxe5 $1 7... Nxc4 8. exf6 gxf6 9. Qe2+ Qe7 10. Ne4 $16 ) 7... c6 8. dxc6 bxc6 9. Bd3 exd4 $10 { 
+
+It's clear something went wrong for white! My calculation was not good enough to find the best line (7. dxe5)
+
+ } 10. O-O Be7 11. c3 O-O $6 12. cxd4 g6 ( 12... Qxd4 $4 13. Bxh7+ $1 13... Kh8 14. Qxd4 { wins the queen. } ) 13. Be3 Nd5 14. Ne4 Nxe3 15. fxe3 f5 16. Nec3 Be6 17. Nd2 c5 18. Qe2 cxd4 19. exd4 Qxd4+ 20. Kh1 Bf7 21. Bxf5 $4 { This was another calculation mistake! } 21... gxf5 22. Qxe7 Qxd2 23. Rxf5 Rae8 $4 { The only move that allows me to save the game. } ( 23... Qxb2 $1 { threatens the rook and knight. } 24. Rg5+ Bg6 $19 { black is just up material. I missed that the black bishop could block here. } ) 24. Qg5+ $1 24... Qxg5 25. Rxg5+ Bg6 26. Rxa5 $1 { The point.
+
+Now I'm up a pawn and was eventually able to convert, despite my struggles. } 26... Re7 27. Kg1 Ref7 28. h3 Rf2 29. Na4 h6 30. Re1 R8f7 31. Ra6 Kg7 32. Rae6 Bf5 33. Re7 Bd3 34. Rxf7+ Rxf7 35. Nc5 Bc4 36. b3 Bd5 37. Rd1 Rf5 38. Na4 Rg5 39. Rd2 h5 40. Nc3 Bc6 41. b4 a6 42. Kh2 h4 43. Nd1 Rg3 44. Re2 Bd7 45. Re3 Ba4 46. Re1 Bc6 47. Ne3 Kg6 48. Rc1 Bb5 49. a4 Bxa4 50. Nf1 Rg5 51. Rc4 Bb5 52. Rf4 Kh5 53. Ne3 Bd3 54. Rd4 Bb5 55. Ng4 Rf5 56. Re4 Bd3 57. Re5 Rxe5 58. Nxe5 Bb5 59. Nf3 Be2 60. Kg1 Bxf3 61. gxf3 Kg5 62. Kf1 Kf4 63. Kf2 Kf5 64. Ke3 Ke5 65. f4+ Kf5 66. Kf3 Kf6 67. Ke4 Ke6 68. f5+ Kf6 69. Kf4 Ke7 70. Ke5 Kf7 71. f6 Kf8 72. Kf5 Kf7 73. Kg5 Kf8 74. Kxh4 { Black resigns } 1-0
+
+
+[Event "Oregon Open 2026: Round 4"]
+[Site "?"]
+[Date "2026.09.13"]
+[Round "?"]
+[White "Cedric Davies"]
+[Black "William Dann"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "B13"]
+[Opening "Caro-Kann Defense: Exchange Variation"]
+[StudyName "Oregon Open 2026"]
+[ChapterName "Round 4"]
+[ChapterURL "https://lichess.org/study/9XJJ93Lr/IN8xQwn1"]
+[Annotator "https://lichess.org/@/takes_takes_takes"]
+[UTCDate "2026.09.13"]
+[UTCTime "05:08:40"]
+[Orientation "white"]
+
+1. e4 c6 { I'm playing black again. } 2. d4 d5 3. exd5 cxd5 4. Bd3 { 
+
+White's plan here is to prevent black from developing (moving) their light square bishop on c8.
+
+ } Nc6 5. c3 Qc7 { 
+
+Black is trying to do the same to white's dark square bishop on c1.
+
+ } 6. Qf3 $5 { 
+
+I have never seen this move before! The two main branches are below.
+
+White is trying to have their cake and eat it too: they want to get Bf4 and not allow an active bishop.
+
+ } ( 6. Ne2 Bg4 7. f3 Bd7 8. Bf4 e5 { With a complex fight } ) ( 6. h3 g6 7. Nf3 Bf5 { developing the light bishop anyway! } ) 6... Nf6 $2 ( 6... Nxd4 $1 { I spent 30 minutes looking at this move and failed to make it for no good reason. My confidence must have been shaken from the last few games. } 7. cxd4 Qxc1+ { is the point. } ) 7. Bf4 $17 { 
+White got everything! Both active bishops, a passive one for me. It's terrible for black.
+
+ } 7... Qa5 8. Nd2 Bg4 9. Qg3 e6 10. Bg5 Bh5 11. Bxf6 gxf6 12. Qh4 Bg6 13. Bxg6 fxg6 14. Qxf6 { and it's already over.
+
+ } Rg8 15. Qxe6+ Ne7 16. Ngf3 Qb5 17. O-O-O Rc8 18. Rhe1 Kd8 19. Qd6+ Ke8 20. Ng5 Rc6 21. Qb8+ Kd7 22. Rxe7+ Bxe7 23. Qxg8 Qa5 24. Ngf3 Rxc3+ 25. Kb1 { White won shortly } 1-0
+
+
+[Event "Oregon Open 2026: Round 5"]
+[Site "?"]
+[Date "2026.09.13"]
+[Round "?"]
+[White "William Dann"]
+[Black "Greg Markowski"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "B13"]
+[Opening "Caro-Kann Defense: Exchange Variation"]
+[StudyName "Oregon Open 2026"]
+[ChapterName "Round 5"]
+[ChapterURL "https://lichess.org/study/9XJJ93Lr/FAasY5xd"]
+[Annotator "https://lichess.org/@/takes_takes_takes"]
+[UTCDate "2026.09.13"]
+[UTCTime "05:10:39"]
+[Orientation "black"]
+
+1. e4 c6 { Playing the white pieces again. Facing my own opening! It's always a pleasure!
+
+ } 2. d4 d5 3. exd5 cxd5 4. Nf3 $5 4... Nf6 ( 4... Bg4 { Trying to activate the light bishop but } 5. h3 Bh5 6. g4 Bg6 7. Ne5 { has two threats, Bb5+ and to trap the light bishop with h4-h5. } Nc6 ( 7... h6 8. Bb5+ Nd7 9. Bxd7+ { wins a queen } ) 8. h4 h6 9. Nxg6 fxg6 10. Qd3 Kf7 11. h5 $18 { Black is under serious attack. } ) 5. Ne5 e6 $6 $16 { 
+
+The problem with this for black is the c8 light square bishop. It's going to be passive the entire game, because it's now blocked by a pawn on e6. 
+
+ } 6. c3 Be7 7. Bd3 O-O 8. Nd2 Nbd7 9. O-O Nxe5 $6 { 
+
+Giving me a bridgehead pawn at e5 allows me to start an attack against the king. That's because there is no longer a defender knight at f6.
+
+ } 10. dxe5 Ne8 11. Qh5 { Charge!! } f5 { 
+
+Blocks my kingside attacking ideas, but opens up new squares. Black's pieces are all on the back rank and passive.
+
+ } 12. Nf3 Nc7 13. Nd4 Qe8 14. Qh3 { Trading queens would reduce pressure on my opponent's king. Not going to happen! } Bd7 15. Kh1 Qf7 16. Be3 a6 17. Rg1 { 
+
+Preparing to open the black position with the g-pawn. I'm going to take my time with this, but it's going to happen.
+
+ } Nb5 18. Nb3 Rfc8 19. a4 Na7 20. f4 Nc6 21. a5 Nd8 22. Nd4 Nc6 23. g4 { 
+
+Charge!! Now I've gotten all my forces where I want them, I'll open the king and attack. Black's passive pieces are unable to stop me:
+
+ } Nxd4 24. Bxd4 g6 25. gxf5 exf5 26. Qe3 Be6 27. Rg2 Kh8 28. Rag1 Rg8 29. Bc2 Rac8 30. Bb3 Qe8 31. Bxd5 $1 { 
+
+The killing blow.
+
+ } 31... Bxd5 32. e6+ { opponent illegally played Bxg2+ } Rg7 33. Bxg7+ Kxg7 34. Qe5+ Kg8 35. Qxd5 { The sacrifice netted extra material, and white shortly won the game. } 1-0
+
+
+[Event "Oregon Open 2026: Round 6"]
+[Site "?"]
+[Date "2026.09.13"]
+[Round "?"]
+[White "Issam Rifai"]
+[Black "William Dann"]
+[Result "0-1"]
+[Variant "Standard"]
+[ECO "D05"]
+[Opening "Queen's Pawn Game: Colle System"]
+[StudyName "Oregon Open 2026"]
+[ChapterName "Round 6"]
+[ChapterURL "https://lichess.org/study/9XJJ93Lr/a6MSUVhp"]
+[Annotator "https://lichess.org/@/takes_takes_takes"]
+[UTCDate "2026.09.13"]
+[UTCTime "05:14:29"]
+[Orientation "white"]
+
+1. d4 Nf6 { 
+
+Tense last game. I am playing the black pieces.
+
+ } 2. Nf3 e6 3. e3 d5 4. Bd3 Bd6 5. Nbd2 Nbd7 6. b3 c5 7. Bb2 Qc7 8. e4 dxe4 9. Nxe4 Nxe4 10. Bxe4 Nf6 11. Bd3 cxd4 $1 { 
+
+This move allows me to prevent white from castling:
+
+ } 12. Nxd4 Bb4+ 13. Kf1 ( 13. c3 Bxc3+ 14. Bxc3 Qxc3+ ) 13... a6 14. h3 O-O 15. Nf3 Bc3 16. Bxc3 Qxc3 17. Qe1 Qc7 18. Qe5 Qe7 19. Ke2 Bd7 20. Nd4 Rfd8 21. Nf5 $5 { 
+
+My opponent is trying to attack my king, but without an overwhelming force, it's going nowhere.
+
+ } 21... Qf8 22. Nh6+ Kh8 23. Ng4 Nd5 { 
+
+Attack gone lol.
+
+ } 24. c4 Nb4 25. Bb1 Nc6 26. Qc3 e5 27. Re1 f5 28. Ne3 Nd4+ 29. Kf1 Bc6 30. Nc2 Qf6 31. Qe3 Re8 32. Nb4 f4 33. Qc3 f3 $6 { Rushing things. There was no need for this. } 34. Be4 fxg2+ 35. Kxg2 Rf8 36. Qg3 Nf5 37. Qg4 Nh6 38. Qg3 Nf5 39. Qg4 Ne3+ $4 $3 { 
+
+This move does not work, but I thought it did! I was low on time and I missed a key defensive idea:
+
+ } 40. fxe3 Qf2+ 41. Kh1 Bxe4+ 42. Qxe4 Rf3 43. Qg4 Rg3 { is all well and good but: } 44. Qxg3 $4 { my opponent thought they had to do this or get checkmated. } ( 44. Re2 $3 44... Rxg4 45. Rxf2 $18 { white has an extra piece. } ) 44... Qxg3 45. Nd5 h6 46. e4 Rf8 47. Re3 Rf3 48. Rxf3 Qxf3+ 49. Kh2 Qxe4 50. Ne7 Qf4+ 51. Kh1 Qg3 52. Rf1 Qxh3+ 53. Kg1 Qg3+ 54. Kh1 Qh4+ 55. Kg1 Qxe7 { black soon won. lucky break! } 0-1

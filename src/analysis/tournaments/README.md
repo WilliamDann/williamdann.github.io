@@ -1,0 +1,1 @@
+Add one annotated PGN file per tournament to this directory. The filename becomes the tournament name in the demo selector. A file can contain multiple games; comments, NAGs, and variations supported by PGN are shown by the analysis interface.

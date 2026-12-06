@@ -1,0 +1,76 @@
+.tournament-analysis {
+  min-height: 100%;
+  padding-right: calc(var(--grid-size) * 2);
+  padding-bottom: calc(var(--grid-size) * 2);
+}
+
+.tournament-analysis-header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.tournament-analysis-header h1 {
+  margin-bottom: 0.5rem;
+}
+
+.tournament-analysis-picker-panel {
+  max-width: 32rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border: 1px solid var(--line-color-1);
+  border-radius: 6px;
+  background: var(--section-bg);
+}
+
+.tournament-analysis-picker {
+  display: grid;
+  gap: 0.35rem;
+  min-width: min(100%, 18rem);
+  color: var(--text-color);
+}
+
+.tournament-analysis-picker select {
+  min-height: 2.5rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--line-color-3);
+  border-radius: 4px;
+  background: var(--bg-color);
+  color: var(--text-color);
+  font: inherit;
+}
+
+.tournament-analysis .analysis-panel {
+  max-width: 90rem;
+  margin-inline: auto;
+}
+
+.tournament-analysis-empty {
+  max-width: 48rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line-color-1);
+  border-radius: 6px;
+  background: var(--section-bg);
+  color: var(--text-color);
+}
+
+.tournament-analysis-empty h2 {
+  margin-bottom: 0.75rem;
+}
+
+.tournament-analysis-empty p {
+  line-height: 1.6;
+}
+
+.tournament-analysis-empty code {
+  font-family: monospace;
+}
+
+@media (max-width: 800px) {
+  .tournament-analysis .analysis-panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

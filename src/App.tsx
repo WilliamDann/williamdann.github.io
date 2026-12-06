@@ -4,6 +4,7 @@ import SideMenu from './components/SideMenu'
 import ThemeToggle from './components/ThemeToggle'
 import Gap from './components/Gap'
 import Ada from './ada/Ada'
+import TournamentAnalysis from './analysis/TournamentAnalysis'
 import './App.css'
 
 type Theme = 'light' | 'dark'
@@ -49,6 +50,14 @@ function Home({ menuOpen }: { menuOpen: boolean }) {
         <Link to="/ada">Play Ada</Link>
       </div>
 
+      <Gap lines={2} />
+      <h3>Tournament Analysis</h3>
+      <p>Browse annotated games from my tournaments.</p>
+      <Gap lines={1} />
+      <div className="keycap-row">
+        <Link to="/analysis">View my analysis</Link>
+      </div>
+
     </div>
   )
 }
@@ -74,11 +83,13 @@ function App() {
         footer={<ThemeToggle theme={theme} onToggle={toggleTheme} />}>
         <Link to="/" onClick={() => setMenuOpen(false)}>Home</Link>
         <Link to="/ada" onClick={() => setMenuOpen(false)}>AdaEngine</Link>
+        <Link to="/analysis" onClick={() => setMenuOpen(false)}>Analysis</Link>
         <a href="https://www.github.com/WilliamDann">GitHub</a>
       </SideMenu>
       <Routes>
         <Route path="/" element={<Home menuOpen={menuOpen} />} />
         <Route path="/ada" element={<Ada menuOpen={menuOpen} />} />
+        <Route path="/analysis" element={<TournamentAnalysis menuOpen={menuOpen} />} />
       </Routes>
     </>
   )
